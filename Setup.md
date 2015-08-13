@@ -1,4 +1,4 @@
-This is the tile server used by the [Explorer](https://github.com/WingLongitude/tile-server to render all the points is [Windshaft](https://github.com/CartoDB/Windshaft).
+Tile server used by the [Explorer](https://github.com/WingLongitude/explorer) to render all the points. Based on [Windshaft](https://github.com/CartoDB/Windshaft).
 
 ## Mapnik
 
